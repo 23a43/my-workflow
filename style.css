@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: sans-serif;
+    min-height: 100vh;
+    
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: gray;
+    height: 100px;
+    
+}
+.navbar h3 {
+    padding: 20px;
+    margin-left: 80px;
+    color: aliceblue;
+}
+.nav-links {
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    list-style: none;
+}
+.section-for-introduction {
+    height: 600px;
+    background-color: #fad9d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.introdution {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+
+
+
